@@ -1,0 +1,39 @@
+project_name: galaxeye_change_detection
+
+model:
+  architecture: UNet
+  encoder: resnet18
+  encoder_weights: null
+  input_channels: 4
+  output_classes: 1
+
+training:
+  image_size: 256
+  batch_size: 8
+  epochs: 8
+  optimizer: AdamW
+  learning_rate: 0.00005
+  loss_function: BCE + Dice Loss
+  threshold: 0.20
+  random_seed: 42
+
+augmentations:
+  horizontal_flip: true
+  vertical_flip: true
+  resize: 256x256
+
+dataset:
+  train_samples: 2781
+  validation_samples: 334
+  test_samples: 77
+
+hardware:
+  local_machine:
+    laptop: HP Pavilion
+    cpu: Intel i5 10th Gen
+    ram: 16GB
+    gpu: MX250 2GB
+
+  cloud_machine:
+    provider: Google Colab
+    gpu: Tesla T4

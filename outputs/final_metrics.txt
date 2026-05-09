@@ -1,0 +1,13 @@
+
+FINAL TEST RESULTS
+
+Precision: 0.3587
+Recall: 0.3495
+F1 Score: 0.3540
+IoU: 0.2151
+
+Confusion Matrix:
+TN: 4516477
+FP: 203740
+FN: 212096
+TP: 113959
